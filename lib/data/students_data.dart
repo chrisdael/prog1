@@ -3,17 +3,17 @@ import '../models/student.dart';
 // ─────────────────────────────────────────────────────────────────────────────
 // STUDENT CONTRIBUTION AREA
 // Each student adds ONE entry to this list.
-// Format: Student(
-//   id: 'unique-id',              ← use your studentNumber as the id
-//   studentNumber: 'MIS/2021/001',
-//   name: 'Full Name Here',
-//   department: 'Management Information Systems',
-//   level: '400',
-//   gpa: 4.5,
-//   email: 'youremail@university.edu.ng',
-//   contributedBy: 'MIS/2021/001 — Full Name',  ← YOUR student number + name
-// ),
-// ─────────────────────────────────────────────────────────────────────────────
+Format: Student(
+id: 'unique-id',              ← use your studentNumber as the id
+studentNumber: 'MIS/2021/001',
+name: 'Full Name Here',
+department: 'Management Information Systems',
+level: '400',
+gpa: 4.5,
+email: 'youremail@university.edu.ng',
+contributedBy: 'MIS/2021/001 — Full Name',  ← YOUR student number + name
+),
+─────────────────────────────────────────────────────────────────────────────
 
 final List<Student> sampleStudents = [
   // ── SAMPLE RECORDS (DO NOT DELETE — use as reference) ──────────────────────
@@ -48,6 +48,14 @@ final List<Student> sampleStudents = [
     contributedBy: 'MIS/2021/003 — Ngozi Adeyemi',
   ),
 
-  // ── STUDENT CONTRIBUTIONS BELOW THIS LINE ──────────────────────────────────
-  // TODO: Add your own Student entry here (see format above)
+  const Student(
+  id: '2102060021',
+  studentNumber: 'MIS/2021/2102060021',
+  name: 'Chris Daael Nkingi',
+  department: 'Management Information Systems',
+  level: '400',
+  gpa: 2.2,
+  email: 'chris.nkingi@final.edu.tr',
+  contributedBy: 'MIS/2021/2102060021 — Chris Dael Nkingi', 
+),
 ];
